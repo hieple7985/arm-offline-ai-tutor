@@ -1,0 +1,14 @@
+# Android / Gradle
+**/build/
+.gradle/
+.idea/
+local.properties
+*.iml
+
+# Python
+.venv/
+__pycache__/
+
+# Large models (kept only in Devpost ZIP)
+models/*.pt
+models/*.ptl
